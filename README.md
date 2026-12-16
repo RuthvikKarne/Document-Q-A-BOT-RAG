@@ -4,6 +4,8 @@
 
 ### Ask your documents. Get answers grounded in their pages.
 
+[![PaperMind CI](https://github.com/RuthvikKarne/Document-Q-A-BOT-RAG/actions/workflows/ci.yml/badge.svg)](https://github.com/RuthvikKarne/Document-Q-A-BOT-RAG/actions/workflows/ci.yml)
+
 PaperMind is a full-stack **Retrieval-Augmented Generation (RAG)** app for uploading text-based PDFs and asking questions in plain language. It retrieves relevant passages from your documents, then uses Gemini to write a concise answer with filename and page references.
 
 <p>
