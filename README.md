@@ -65,6 +65,26 @@ The animated diagram follows both paths: document ingestion builds the searchabl
 | Vector database | ChromaDB persistent client |
 | Answer generation | Google Gemini API (`gemini-3.8-flash`) |
 
+## Quality checks
+
+The backend unit tests cover deterministic page chunking and run without a Gemini API key:
+
+```bash
+python -m unittest discover -s backend/tests -v
+python -m compileall -q backend
+```
+
+The frontend checks run from its directory:
+
+```bash
+cd frontend
+npm ci
+npm run lint
+npm run build
+```
+
+These checks also run in GitHub Actions on pushes to `main` and on pull requests.
+
 ## Quick start
 
 ### Prerequisites
