@@ -41,3 +41,5 @@ jobs:
           python-version: "3.12"
       - name: Compile Python modules
         run: python -m compileall -q backend
+      - name: Run backend unit tests
+        run: python -m unittest discover -s backend/tests -v
