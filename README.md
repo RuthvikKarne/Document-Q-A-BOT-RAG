@@ -16,6 +16,8 @@ PaperMind is a full-stack **Retrieval-Augmented Generation (RAG)** app for uploa
 </p>
 
 <p>
+  <a href="https://document-q-a-bot-rag.vercel.app"><strong>Live app</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://document-q-a-bot-rag.onrender.com"><strong>Live API</strong></a>
   &nbsp;·&nbsp;
   <a href="#quick-start"><strong>Run locally</strong></a>
@@ -26,6 +28,14 @@ PaperMind is a full-stack **Retrieval-Augmented Generation (RAG)** app for uploa
 </div>
 
 ---
+
+## Live app screenshot
+
+The deployed frontend opens to an empty workspace. Upload a PDF and add a Gemini API key to begin indexing and asking questions.
+
+<div align="center">
+  <a href="https://document-q-a-bot-rag.vercel.app/"><img src="./docs/screenshots/live-workspace.jpg" alt="PaperMind live app showing PDF upload, a new workspace, and the document question input" width="100%" /></a>
+</div>
 
 ## RAG, from PDF to answer
 
